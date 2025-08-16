@@ -1,0 +1,2 @@
+# v2rayN-rpm
+提供v2rayN的所有releases版本的x64deb安装文件由alien的转译适用于fedora的rpm安装文件
